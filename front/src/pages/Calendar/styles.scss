@@ -1,0 +1,50 @@
+.calendar-page {
+  padding: 24px;
+  background: #fff;
+  min-height: calc(100vh - 72px);
+
+  .calendar-header {
+    margin-bottom: 24px;
+    
+    h2 {
+      margin: 0;
+    }
+  }
+
+  .calendar-wrapper {
+    .goals-calendar {
+      .ant-picker-calendar-date-content {
+        height: auto;
+        min-height: 60px;
+      }
+
+      .calendar-cell {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        margin-top: 4px;
+
+        .goal-marker {
+          width: 20px;
+          height: 20px;
+          border-radius: 4px;
+          background-color: #d9d9d9;
+          font-size: 10px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: white;
+          
+          &.more {
+            background-color: #bfbfbf;
+            font-size: 10px;
+            font-weight: bold;
+          }
+        }
+      }
+    }
+    .goals-calendar .ant-radio-group {
+      display: none;
+    }
+  }
+}

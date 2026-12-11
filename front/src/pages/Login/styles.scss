@@ -1,0 +1,32 @@
+.login-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding-top: 50px;
+
+  .login-card {
+    .login-title {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .login-form {
+      .login-button {
+        width: 100%;
+      }
+    }
+
+    .login-footer {
+      text-align: center;
+      margin-top: 16px;
+
+      a {
+        cursor: pointer;
+        color: #1677ff;
+        
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

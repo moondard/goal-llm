@@ -1,0 +1,108 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  background: #1a1a1a;
+  padding: 0 32px;
+  height: 72px;
+
+  .logo {
+    margin-right: 56px;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: opacity 0.2s;
+
+    &:hover {
+      opacity: 0.8;
+    }
+
+    .logo-image {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+  }
+
+  .header-menu {
+    flex: 1;
+    background: transparent;
+    border-bottom: none;
+    display: flex;
+    justify-content: flex-start;
+
+    &::after {
+      display: none;
+    }
+
+    .ant-menu-item {
+      color: rgba(255, 255, 255, 0.85);
+      
+      &::after {
+        display: none;
+      }
+
+      &:hover {
+        color: #ffffff;
+      }
+    }
+
+    .ant-menu-item-selected {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      
+      &:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+    }
+
+    .right-item {
+      margin-left: auto;
+    }
+  }
+
+  .right-actions {
+    flex-shrink: 0;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+
+    .ant-btn {
+      height: 72px;
+      padding: 0 16px;
+      font-size: 14px;
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.85);
+      border-radius: 6px;
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      box-shadow: none !important;
+      border: none !important;
+      outline: none !important;
+
+      &:hover {
+        color: #ffffff;
+        background: rgba(255, 255, 255, 0.12);
+      }
+
+      &:focus, &:active, &:focus-visible {
+        box-shadow: none !important;
+        outline: none !important;
+      }
+
+      transition: background 0.2s ease;
+
+    }
+
+    .ant-btn-text {
+      background: transparent;
+    }
+  }
+}

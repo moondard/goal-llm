@@ -1,0 +1,26 @@
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+from app.api import auth, goals, subtasks, llm
+
+# Инициализация FastAPI приложения
+app = FastAPI(title="Goal Planner API", version="0.1.0", redirect_slashes=False)
+
+# Подключение роутеров
+app.include_router(auth.router)
+app.include_router(goals.router)
+app.include_router(subtasks.router)
+app.include_router(llm.router)
+
+# Настройка CORS для взаимодействия с фронтендом
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+# Корневой эндпоинт — проверка работоспособности
+@app.get("/")
+def root():
+    return {"message": "Goal Planner API is running"}

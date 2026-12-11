@@ -1,0 +1,51 @@
+.goals-page {
+  max-width: 900px;
+  margin: 0 auto;
+
+  .goals-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+
+    .goals-title {
+      margin: 0;
+    }
+  }
+
+  .goal-card {
+    margin-bottom: 16px;
+    cursor: pointer;
+
+    .goal-card-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+
+      .goal-info {
+        flex: 1;
+
+        .goal-header {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          flex-wrap: wrap;
+          margin-bottom: 12px;
+
+          .goal-title {
+            margin: 0;
+          }
+        }
+
+        .goal-dates {
+          margin-bottom: 12px;
+          color: rgba(0, 0, 0, 0.45);
+        }
+
+        .goal-progress {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}

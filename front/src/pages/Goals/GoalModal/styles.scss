@@ -1,0 +1,70 @@
+.goal-modal {
+  .goal-form {
+    .form-item-full {
+      width: 100%;
+    }
+
+    .subtasks-section {
+      margin-bottom: 24px;
+      padding: 16px;
+      background: #fafafa;
+      border-radius: 8px;
+      border: 1px solid #f0f0f0;
+
+      .subtasks-label {
+        font-weight: 500;
+        margin-bottom: 8px;
+        color: rgba(0, 0, 0, 0.85);
+      }
+
+      .subtasks-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 12px;
+
+        .subtask-tag {
+          padding: 4px 8px;
+          font-size: 14px;
+        }
+      }
+
+      .add-subtask-row {
+        display: flex;
+        gap: 8px;
+
+        .subtask-input {
+          flex: 1;
+        }
+      }
+
+      .smart-goal-row {
+        margin-bottom: 12px;
+
+        .ant-btn {
+          border-style: dashed;
+          color: #faad14;
+          border-color: #faad14;
+
+          &:hover {
+            border-color: #ffc53d;
+            color: #ffc53d;
+          }
+        }
+      }
+
+      .generate-plan-row {
+        .ant-btn {
+          border-style: dashed;
+          color: #722ed1;
+          border-color: #722ed1;
+
+          &:hover {
+            border-color: #9254de;
+            color: #9254de;
+          }
+        }
+      }
+    }
+  }
+}
